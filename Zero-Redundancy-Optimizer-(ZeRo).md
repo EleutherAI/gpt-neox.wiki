@@ -1,1 +1,0 @@
-# Zero Redundancy Optimizer (ZeRo)
