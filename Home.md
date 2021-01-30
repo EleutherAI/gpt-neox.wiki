@@ -4,11 +4,19 @@ The purpose of this wiki is to organize information about all the different term
 
 ## To Do List:
 Each item on this list should have its own page.
-### Optimizations
+### ZeRO
 * ZeRO
 * ZeRO Stage 1 vs 2 vs 3
+* ZeRO Offload
+
+### Structural Optimizations
 * Pipeline Parallelism
 * Kernel Optimization
+* Gradient Clipping
+* Progressive Layer Dropping
+
+### Attention
+* Sparse Attention
 
 ### Checkpointing
 * Model Checkpointing
