@@ -1,7 +1,7 @@
-|                     | GPT-NeoX (Deepspeed) | NVIDIA Megatron | DeepSpeed Megatron |
-|---------------------|-----------|----------------|--------------------|
-| model parallel      | ?         | ?              | ?                  |
-| data parallel       | y         | ?              | ?                  |
-| pipeline parallel   | y         | ?              | ?                  |
-| other optimizations | ZeRO      | ?              | ?                  |
-| benchmarks          |           |                |                    |
+|                     | GPT-NeoX | NVIDIA Megatron | DeepSpeed Megatron |
+|---------------------|----------|-----------------|--------------------|
+| model parallel      | n        | ?               | y                  |
+| data parallel       | y        | ?               | y                  |
+| pipeline parallel   | y        | ?               | y                  |
+| other optimizations | ZeRO     | ?               | ZeRO               |
+| benchmarks          |          |                 |                    |
