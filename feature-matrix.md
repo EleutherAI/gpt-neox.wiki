@@ -1,4 +1,4 @@
-|                     | GPT-NeoX | NVIDIA Megatron | DeepSpeed Megatron |
+|                     | GPT-NeoX (Deepspeed) | NVIDIA Megatron | DeepSpeed Megatron |
 |---------------------|-----------|----------------|--------------------|
 | model parallel      | ?         | ?              | ?                  |
 | data parallel       | y         | ?              | ?                  |
